@@ -1,0 +1,31 @@
+:root { --page: #F1F7F6; --text: #163A3B; --muted: #587472; --accent: #0F766E; --border: #CFE3DF; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Tahoma, Arial, sans-serif; font-size: 16px; line-height: 1.7; background: var(--page); color: var(--text); }
+.container { width: 92%; max-width: 1080px; margin: 0 auto; }
+.header { background: white; border-bottom: 1px solid var(--border); }
+.header-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 16px 0; }
+.header strong { font-size: 22px; color: var(--accent); }
+small { color: var(--muted); }
+main { padding-top: 28px; padding-bottom: 26px; }
+h1, h2, h3, p { margin: 0; }
+h1 { font-size: 30px; margin: 5px 0; }
+h2 { font-size: 21px; }
+.intro { margin-bottom: 36px; }
+.intro strong { color: var(--accent); font-size: 14px; }
+.intro p { color: var(--muted); }
+footer { border-top: 1px solid var(--border); padding: 24px 0; font-size: 13px; color: var(--muted); }
+button { font: inherit; cursor: pointer; }
+.schedule { height: 300px; overflow-y: auto; background: white; border: 1px solid var(--border); border-radius: 14px; }
+.schedule h2 { position: sticky; top: 0; z-index: 1; background: var(--accent); color: white; padding: 12px 20px; }
+.session { display: flex; align-items: flex-start; gap: 20px; border-bottom: 1px solid var(--border); padding: 15px 20px; }
+.session time { color: var(--accent); font-weight: bold; flex-shrink: 0; }
+.session h3 { font-size: 17px; }
+.session p { color: var(--muted); font-size: 14px; }
+.partners { margin-top: 22px; }
+.scroll-row { overflow-x: auto; border: 1px solid var(--border); border-radius: 12px; background: white; margin-top: 8px; }
+.partner-row { display: flex; gap: 14px; width: 1218px; padding: 14px; }
+.partner-row span { flex: 1; text-align: center; padding: 18px 8px; background: #DDF3EE; color: var(--accent); border-radius: 6px; font-weight: bold; }
+.panel { margin-top: 22px; border: 1px solid var(--border); background: white; border-radius: 14px; padding: 20px; }
+.panel p { margin-top: 8px; }
+.help-link { position: fixed; inset-inline-end: 20px; bottom: 20px; z-index: 3; background: var(--accent); color: white; text-decoration: none; border-radius: 28px; padding: 9px 24px; }
+footer { padding-bottom: 78px; }
