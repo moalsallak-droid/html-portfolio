@@ -1,0 +1,30 @@
+:root { --page: #F5F3FF; --text: #241B35; --muted: #6B6475; --accent: #6D28D9; --border: #DDD6FE; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Tahoma, Arial, sans-serif; font-size: 16px; line-height: 1.7; background: var(--page); color: var(--text); }
+.container { width: 92%; max-width: 1080px; margin: 0 auto; }
+.header { background: white; border-bottom: 1px solid var(--border); }
+.header-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 16px 0; }
+.header strong { font-size: 22px; color: var(--accent); }
+small { color: var(--muted); }
+main { padding-top: 28px; padding-bottom: 26px; }
+h1, h2, h3, p { margin: 0; }
+h1 { font-size: 30px; margin: 5px 0; }
+h2 { font-size: 21px; }
+.intro { margin-bottom: 36px; }
+.intro strong { color: var(--accent); font-size: 14px; }
+.intro p { color: var(--muted); }
+footer { border-top: 1px solid var(--border); padding: 24px 0; font-size: 13px; color: var(--muted); }
+button { font: inherit; cursor: pointer; }
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; align-items: start; padding-top: 14px; }
+.card { position: relative; background: white; border: 1px solid var(--border); border-radius: 14px; padding: 54px 22px 20px; min-width: 0; }
+.featured { top: -14px; border-color: var(--accent); }
+.badge { position: absolute; inset-block-start: 14px; inset-inline-end: 14px; background: #EDE9FE; color: var(--accent); border-radius: 20px; padding: 2px 12px; font-weight: bold; font-size: 13px; }
+.number { display: inline-block; background: #EDE9FE; color: var(--accent); font-size: 26px; font-weight: bold; padding: 3px 16px; border-radius: 10px; margin-bottom: 12px; }
+.card h2 { margin: 2px 0 12px; }
+.description { height: 116px; overflow-y: auto; border: 1px solid var(--border); border-radius: 6px; padding: 10px; color: var(--muted); margin-top: 10px; font-size: 14px; }
+.description p + p { margin-top: 8px; }
+.price { color: var(--accent); margin: 12px 0; }
+.price strong { font-size: 28px; }
+.card button { width: 100%; color: white; background: var(--accent); border: 0; border-radius: 7px; padding: 8px; font-weight: bold; }
+.tip { background: #EDE9FE; border-radius: 10px; padding: 20px; margin-top: 24px; }
+@media (max-width: 800px) { .cards { grid-template-columns: 1fr; gap: 32px; } }
