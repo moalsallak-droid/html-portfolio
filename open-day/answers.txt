@@ -1,0 +1,4 @@
+Question 4 - Repair the open day visitor table
+Before the repair, the number 8 appears under the Time heading. It should appear under Visitors.
+After the repair, 8 is the number of visitors to Lab A in the Evening.
+Total visitors: 12 + 8 + 5 = 25.
