@@ -1,0 +1,94 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #F5F3FF;
+  padding: 72px 24px;
+}
+
+.profile {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 36px;
+  max-width: 900px;
+  margin: 0 auto;
+  background-color: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  border-radius: 18px;
+  padding: 28px;
+}
+
+.photo {
+  width: 330px;
+  max-width: 100%;
+  border-radius: 20px;
+}
+
+.info {
+  flex: 1 1 300px;
+  min-width: 0;
+}
+
+h1 {
+  color: #183B42;
+  font-size: 48px;
+  line-height: 1.2;
+  margin: 0;
+}
+
+h2 {
+  color: #6D28D9;
+  font-size: 28px;
+  margin: 4px 0 14px;
+}
+
+p {
+  color: #64748B;
+  font-size: 24px;
+  margin: 0 0 20px;
+}
+
+.skills, .buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skills span {
+  background-color: #EDE9FE;
+  color: #6D28D9;
+  padding: 5px 20px;
+  border-radius: 10px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.buttons {
+  margin-top: 22px;
+}
+
+button {
+  flex: 1 1 150px;
+  font: inherit;
+  font-size: 20px;
+  font-weight: bold;
+  padding: 8px 14px;
+  border: 2px solid #6D28D9;
+  border-radius: 10px;
+}
+
+.primary {
+  color: #FFFFFF;
+  background-color: #6D28D9;
+}
+
+.secondary {
+  color: #6D28D9;
+  background-color: #FFFFFF;
+}
