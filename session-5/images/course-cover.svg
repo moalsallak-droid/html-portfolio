@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="240" viewBox="0 0 480 240">
+  <rect width="480" height="240" rx="12" fill="#e8eef6"/>
+  <g stroke="#334155" stroke-width="2">
+    <rect x="22" y="28" width="210" height="184" rx="8" fill="white"/>
+    <rect x="248" y="28" width="210" height="184" rx="8" fill="white"/>
+    <path d="M22 52H232 M248 52H458"/>
+  </g>
+  <g fill="#64748b"><circle cx="36" cy="40" r="3"/><circle cx="46" cy="40" r="3"/><circle cx="262" cy="40" r="3"/><circle cx="272" cy="40" r="3"/></g>
+  <g font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e293b"><text x="38" y="77">HTML Content</text><text x="264" y="77">HTML Forms</text></g>
+  <rect x="38" y="90" width="178" height="60" rx="4" fill="#bfdbfe"/>
+  <path d="M38 150l55-42 38 30 30-20 55 32" fill="#60a5fa"/>
+  <g stroke="#94a3b8" stroke-width="4" stroke-linecap="round"><path d="M40 166h158 M40 180h124 M40 194h145"/></g>
+  <g font-family="sans-serif" font-size="10" fill="#475569"><text x="264" y="98">Name</text><text x="264" y="143">Email</text></g>
+  <g stroke="#94a3b8" fill="#f8fafc"><rect x="264" y="105" width="178" height="21" rx="3"/><rect x="264" y="150" width="178" height="21" rx="3"/></g>
+  <rect x="264" y="181" width="78" height="21" rx="4" fill="#2563eb"/><text x="282" y="195" font-family="sans-serif" font-size="11" fill="white">Submit</text>
+</svg>
