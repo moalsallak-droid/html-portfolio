@@ -1,0 +1,13 @@
+1. ربط ملف CSS
+index.html: href="styles.css"
+pages/courses.html: href="../styles.css"
+المسار الثاني يرجع من مجلد pages إلى المجلد الأب.
+
+2. Selector
+.course-card[data-status="full"] .status
+يختار العنصر الذي يحمل class="status" داخل بطاقة course-card التي قيمة data-status فيها full، وليس البطاقة نفسها.
+
+3. الاختبار
+عند تغيير --brand إلى #6845a8 تغير لون h1 في الصفحتين ولون اسمي الكورسين إلى البنفسجي.
+عند تغيير حالة HTML Basics إلى full والنص إلى «اكتمل العدد» أصبحت خلفية الحالة رمادية دون تغيير CSS.
+تمت إعادة اللون والحالة إلى القيم الأصلية.
