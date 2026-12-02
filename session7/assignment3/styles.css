@@ -1,0 +1,96 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #F1F5F9;
+  color: #64748B;
+  padding: 32px 20px;
+}
+
+.container {
+  max-width: 510px;
+  margin: 0 auto;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 26px;
+}
+
+h1, h2 {
+  color: #0F172A;
+}
+
+h1 {
+  font-size: 42px;
+  margin: 0 0 2px;
+}
+
+.card {
+  background-color: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  border-right-width: 5px;
+  border-radius: 12px;
+  padding: 16px 18px;
+  margin-bottom: 20px;
+  text-align: right;
+}
+
+.badge {
+  display: inline-block;
+  padding: 2px 14px;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+h2 {
+  font-size: 27px;
+  margin: 8px 0 0;
+}
+
+p {
+  font-size: 18px;
+  margin: 0 0 5px;
+}
+
+button {
+  color: #FFFFFF;
+  font: inherit;
+  font-weight: bold;
+  font-size: 18px;
+  border: none;
+  border-radius: 7px;
+  padding: 5px 26px;
+  margin-top: 5px;
+}
+
+.first {
+  border-right-color: #0369A1;
+}
+
+.first .badge {
+  background-color: #E0F2FE;
+  color: #0369A1;
+}
+
+.first button {
+  background-color: #0369A1;
+}
+
+.second {
+  border-right-color: #15803D;
+}
+
+.second .badge {
+  background-color: #DCFCE7;
+  color: #15803D;
+}
+
+.second button {
+  background-color: #15803D;
+}
