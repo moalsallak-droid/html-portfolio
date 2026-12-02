@@ -1,0 +1,15 @@
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.card { position: relative; min-width: 0; }
+.badge { position: absolute; inset-block-start: 12px; inset-inline-end: 12px; }
+.intro-note { position: relative; top: 8px; }
+.notice-box { position: relative; }
+.general { position: absolute; inset-inline-start: 64px; top: 48px; z-index: 1; }
+.urgent { position: absolute; inset-inline-start: 12px; top: 12px; z-index: 2; }
+.requests { height: 280px; overflow-y: auto; }
+.requests h2 { position: sticky; top: 0; z-index: 3; }
+.event-scroll { overflow-x: auto; }
+.event-row { display: flex; gap: 12px; width: 1180px; padding: 12px; }
+.event-row span { flex: 1; }
+.help-link { position: fixed; bottom: 20px; inset-inline-end: 20px; z-index: 4; }
+@media (max-width: 800px) { .cards { grid-template-columns: 1fr; } }
+.general { height: 94px; display: flex; flex-direction: column; justify-content: flex-end; padding: 5px 12px; line-height: 1.3; }
